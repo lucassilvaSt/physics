@@ -12,7 +12,7 @@ tools: "TODO: e.g. Tool1 • Tool2"
 
 # The picture on the card. Put the image in assets/images/ and write its path here.
 header:
-  teaser: /assets/images/placeholder.png
+  teaser: /assets/images/panels_1.png
 
 featured: true
 order: 2

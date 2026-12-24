@@ -9,7 +9,7 @@ Hey, I'm Lucas Silva, currently a senior at Stuyvesant High School. I really lik
 
 <!-- EDIT THIS: one or two sentences on what you've worked on or what you want to study next. Bia version: This site collects my projects, from [what you built or measured] to [another project]. Next year I want to study [physics / engineering / ...].
 When I'm not doing physics, you'll find me [hobbies].-->
-This site has some of the projects I've done so far, from my internship at Berkeley to the Solar Panel Board I built in middle school. In college I want to learn a lot more about about physics.
+This site has some of the projects I've done so far, from my internship at UC Berkeley to the Solar Panel Board I built in middle school. In college I want to learn a lot more about about physics.
 
 My other hobbies are listening to music, playing games, and hanging out with my friends. Also, I'm trying to learn how to a handstand independently (I can almost hold it for a full second before I fall).
 
